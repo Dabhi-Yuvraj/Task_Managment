@@ -1,0 +1,86 @@
+
+.manage-board-container {
+    padding: 25px;
+}
+
+.manage-board-container h2 {
+    margin-bottom: 20px;
+}
+
+.manage-board-info,
+.add-member-form {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.manage-board-info h3,
+.add-member-form h3 {
+    margin-bottom: 10px;
+}
+
+.add-member-form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-member-form button,
+.remove-member-btn {
+    padding: 9px 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.members-table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.members-table th,
+.members-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.members-table th {
+    background: #f0f0f0;
+}
+
+.remove-member-btn {
+    background: #dc2626;
+}
+
+.member-success {
+    color: green;
+    margin-bottom: 15px;
+}
+
+.member-error {
+    color: red;
+    margin-bottom: 15px;
+}
+.back-button {
+    padding: 10px 16px;
+    margin-bottom: 20px;
+    background: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.back-button:hover {
+    background: #4b5563;
+}

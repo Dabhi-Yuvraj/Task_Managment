@@ -1,0 +1,201 @@
+
+.all-boards-container {
+    min-height: 100vh;
+    padding: 25px;
+    background-color: #f5f6fa;
+}
+
+.all-boards-container h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* Create Board Form */
+.create-board-form {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.create-board-form h3 {
+    margin-bottom: 18px;
+}
+
+.create-board-form input,
+.create-board-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.create-board-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Form Buttons */
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.form-actions button {
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.form-actions button:hover {
+    background: #1d4ed8;
+}
+
+.form-actions button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.form-actions .cancel-edit-btn {
+    background: #6b7280;
+}
+
+.form-actions .cancel-edit-btn:hover {
+    background: #4b5563;
+}
+
+/* Board List */
+.all-boards-container > h3 {
+    margin-bottom: 15px;
+}
+
+.boards-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.boards-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.boards-table th,
+.boards-table td {
+    padding: 14px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.boards-table th {
+    background: #f0f0f0;
+}
+
+.boards-table tr:hover {
+    background: #f9f9f9;
+}
+
+/* Action Buttons */
+.board-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.board-actions button {
+    padding: 9px 14px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* Manage Members */
+.manage-members-btn {
+    background: #2563eb;
+}
+
+.manage-members-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Edit Board */
+.edit-board-btn {
+    background: #2563eb;
+}
+
+.edit-board-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Delete Board */
+.delete-board-btn {
+    background: #dc2626;
+}
+
+.delete-board-btn:hover {
+    background: #b91c1c;
+}
+
+/* Back Button */
+.back-button {
+    padding: 10px 16px;
+    margin-bottom: 20px;
+    background: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.back-button:hover {
+    background: #4b5563;
+}
+
+/* Messages */
+.boards-success {
+    color: green;
+    margin-bottom: 15px;
+}
+
+.boards-error {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.boards-message {
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .all-boards-container {
+        padding: 15px;
+    }
+
+    .create-board-form {
+        padding: 15px;
+    }
+
+    .board-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .board-actions button {
+        width: 100%;
+    }
+}

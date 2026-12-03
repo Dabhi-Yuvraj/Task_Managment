@@ -1,0 +1,107 @@
+
+/* Main Container */
+.admin-tasks-container {
+    padding: 25px;
+    background: #f5f6fa;
+    min-height: 100vh;
+}
+
+/* Heading */
+.admin-tasks-container h2 {
+    margin: 20px 0;
+    color: #222;
+}
+
+/* Common Buttons */
+.admin-tasks-container > button {
+    padding: 10px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+}
+
+.admin-tasks-container > button:hover {
+    background: #1d4ed8;
+}
+
+/* Back to Dashboard */
+.admin-tasks-container > button.back-button {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    background: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.admin-tasks-container > button.back-button:hover {
+    background: #4b5563;
+}
+
+/* Board Dropdown */
+.admin-tasks-container select {
+    padding: 10px 15px;
+    margin: 5px;
+    min-width: 200px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Task Card */
+.admin-tasks-container .task-card {
+    background: white;
+    padding: 20px;
+    margin: 15px 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.admin-tasks-container .task-card:hover {
+    border-color: #2563eb;
+}
+
+/* Delete Task */
+.admin-tasks-container .delete-task-btn {
+    padding: 9px 16px;
+    margin: 0 5px 15px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.admin-tasks-container .delete-task-btn:hover {
+    background: #b91c1c;
+}
+
+/* Error Message */
+.admin-tasks-container .task-error {
+    color: #dc2626;
+    margin: 12px 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .admin-tasks-container {
+        padding: 15px;
+    }
+
+    .admin-tasks-container select {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .admin-tasks-container > button {
+        margin: 5px 0;
+    }
+}

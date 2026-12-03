@@ -1,0 +1,120 @@
+
+/* Modal Background */
+.task-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 1000;
+}
+
+/* Modal Box */
+.task-modal {
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.task-modal h2 {
+    margin-bottom: 20px;
+    color: #222;
+    font-size: 23px;
+}
+
+/* Form */
+.task-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.task-modal input,
+.task-modal textarea,
+.task-modal select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    background: white;
+    color: #333;
+}
+
+.task-modal textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.task-modal input:focus,
+.task-modal textarea:focus,
+.task-modal select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Buttons */
+.task-modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.task-modal-actions button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
+
+.task-modal-actions button:hover {
+    background: #1d4ed8;
+}
+
+.task-modal-actions button:last-child {
+    background: #6b7280;
+}
+
+.task-modal-actions button:last-child:hover {
+    background: #4b5563;
+}
+
+.task-modal-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Error */
+.task-error {
+    margin-bottom: 15px;
+    color: #dc2626;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .task-modal {
+        padding: 18px;
+    }
+
+    .task-modal-actions {
+        flex-direction: column;
+    }
+
+    .task-modal-actions button {
+        width: 100%;
+    }
+}

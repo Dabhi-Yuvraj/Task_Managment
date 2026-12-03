@@ -1,0 +1,57 @@
+
+.users-container {
+    padding: 25px;
+}
+
+.users-container h2 {
+    margin-bottom: 15px;
+}
+
+.users-count {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.users-table th,
+.users-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.users-table th {
+    background: #f0f0f0;
+}
+
+.users-table tr:hover {
+    background: #f9f9f9;
+}
+
+.back-button {
+    padding: 10px 16px;
+    margin-bottom: 20px;
+    background: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    background: #4b5563;
+}
+
+.users-message {
+    padding: 20px;
+}
+
+.users-error {
+    padding: 20px;
+    color: #dc2626;
+}
